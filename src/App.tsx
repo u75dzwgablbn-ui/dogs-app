@@ -1,10 +1,24 @@
-import { useState } from 'react'
-import './App.css'
+import { useState } from "react";
+import { BrowserRouter, Routes, Route } from "react-router";
+import { TopNav } from "./components/topNav/topNav";
+import "./App.css";
+import { Home } from "./pages/home";
+import { Dogs } from "./pages/dogs";
 
 function App() {
   return (
-    <h1>start</h1>
-  )
+    <BrowserRouter>
+      <TopNav />
+      <Routes>
+        <Route path="/" element={<Home/>} />
+        <Route path="/dogs" element={<Dogs/>} />
+      </Routes>
+
+
+
+
+    </BrowserRouter>
+  );
 }
 
-export default App
+export default App;
