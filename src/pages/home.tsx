@@ -1,6 +1,6 @@
 export const Home = () => {
   return (
   <div>
-    <h1>test home</h1>
+    <h1>home costam blablabla</h1>
   </div>)
 };

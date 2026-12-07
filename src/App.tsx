@@ -1,9 +1,8 @@
-import { useState } from "react";
 import { BrowserRouter, Routes, Route } from "react-router";
 import { TopNav } from "./components/topNav/topNav";
 import "./App.css";
 import { Home } from "./pages/home";
-import { Dogs } from "./pages/dogs";
+import {DogsPage} from "./pages/dogs";
 
 function App() {
   return (
@@ -11,7 +10,7 @@ function App() {
       <TopNav />
       <Routes>
         <Route path="/" element={<Home/>} />
-        <Route path="/dogs" element={<Dogs/>} />
+        <Route path="/dogs" element={<DogsPage/>} />
       </Routes>
 
 
