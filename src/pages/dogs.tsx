@@ -8,6 +8,7 @@ const Dogs: Dog[] = dogs;
 export const DogsPage = () => {
   const [search, setSearch] = useState("");
   const [size, setSize] = useState("all");
+  const [sort, setSort] = useState("default");
 
   const filteredDogs = Dogs.filter(
     (dog) =>
@@ -15,8 +16,13 @@ export const DogsPage = () => {
       (size === "all" ||
         (size === "small" && dog.weight <= 5) ||
         (size === "avg" && dog.weight > 5 && dog.weight <= 10) ||
-        (size === "big" && dog.weight > 10))
-  );
+        (size === "big" && dog.weight > 10)),
+  ).sort((a, b) => {
+    if (sort === "name") return a.breed.localeCompare(b.breed, "pl");
+    if (sort === "priceAsc") return a.price - b.price;
+    if (sort === "priceDesc") return b.price - a.price;
+    return 0;
+  });
 
   return (
     <main>
@@ -33,6 +39,13 @@ export const DogsPage = () => {
         <option value="small">Mały (do 5 kg)</option>
         <option value="avg">Średni (5–10 kg)</option>
         <option value="big">Duży (powyżej 10 kg)</option>
+      </select>
+
+      <select value={sort} onChange={(e) => setSort(e.target.value)}>
+        <option value="default">Domyślnie</option>
+        <option value="name">Nazwa (A–Z)</option>
+        <option value="priceAsc">Cena: od najniższej</option>
+        <option value="priceDesc">Cena: od najwyższej</option>
       </select>
 
       {filteredDogs.length === 0 && <p>Nie znaleziono żadnej rasy.</p>}
