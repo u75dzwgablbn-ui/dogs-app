@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "breed": "Labrador Retriever",
+    "weight": 32,
+    "price": 4500,
+    "description": "Przyjazny, inteligentny i bardzo towarzyski pies rodzinny, który uwielbia wodę oraz zabawę."
+  },
+  {
+    "id": 2,
+    "breed": "Owczarek niemiecki",
+    "weight": 35,
+    "price": 4000,
+    "description": "Wszechstronny, lojalny i odważny pies stróżujący oraz pracujący o wysokiej inteligencji."
+  },
+  {
+    "id": 3,
+    "breed": "Golden Retriever",
+    "weight": 31,
+    "price": 5000,
+    "description": "Łagodny, cierpliwy i oddany pies, doskonale sprawdzający się jako towarzysz dzieci i pies terapeutyczny."
+  },
+  {
+    "id": 4,
+    "breed": "Buldog francuski",
+    "weight": 12,
+    "price": 6500,
+    "description": "Mały, muskularny pies o pogodnym usposobieniu, świetnie odnajdujący się w mieszkaniach w mieście."
+  },
+  {
+    "id": 5,
+    "breed": "Chihuahua",
+    "weight": 2.5,
+    "price": 4500,
+    "description": "Najmniejsza rasa psa na świecie, charakteryzująca się dużą odwagą, żywiołowością i silnym przywiązaniem do opiekuna."
+  },
+  {
+    "id": 6,
+    "breed": "Beagle",
+    "weight": 11,
+    "price": 3800,
+    "description": "Wesoły, ciekawski i energiczny pies gończy o doskonałym węchu i łagodnym charakterze."
+  },
+  {
+    "id": 7,
+    "breed": "Border Collie",
+    "weight": 18,
+    "price": 5500,
+    "description": "Niezwykle bystry i pracowity pies pasterski, wymagający dużej dawki ruchu oraz stymulacji umysłowej."
+  },
+  {
+    "id": 8,
+    "breed": "Yorkshire Terrier",
+    "weight": 3,
+    "price": 4200,
+    "description": "Mały, pełen energii pies o jedwabistej sierści, który mimo niewielkich rozmiarów ma temperament teriera."
+  },
+  {
+    "id": 9,
+    "breed": "Cavalier King Charles Spaniel",
+    "weight": 7,
+    "price": 6000,
+    "description": "Czuły, spokojny i bardzo towarzyski pies do towarzystwa, pozbawiony agresji i chętny do pieszczot."
+  },
+  {
+    "id": 10,
+    "breed": "Siberian Husky",
+    "weight": 23,
+    "price": 4000,
+    "description": "Wytrzymały pies zaprzęgowy o niezależnym charakterze, wymagający bardzo dużej ilości codziennej aktywności."
+  },
+  {
+    "id": 11,
+    "breed": "Shih Tzu",
+    "weight": 6,
+    "price": 3800,
+    "description": "Spokojny, wesoły i towarzyski mały pies o długiej sierści, idealny dla osób szukających domowego pupila."
+  },
+  {
+    "id": 12,
+    "breed": "Jamnik krótkowłosy",
+    "weight": 9,
+    "price": 3500,
+    "description": "Odważny, sprytny i oddany pies o wydłużonej sylwetce, posiadający silny instynkt łowiecki."
+  },
+  {
+    "id": 13,
+    "breed": "Mops",
+    "weight": 7.5,
+    "price": 5000,
+    "description": "Uroczy, pogodny i towarzyski pies o charakterystycznej pomarszczonej kufie, uwielbiający bliskość człowieka."
+  },
+  {
+    "id": 14,
+    "breed": "Berneński pies pasterski",
+    "weight": 45,
+    "price": 5500,
+    "description": "Duży, zrównoważony i niezwykle łagodny pies rodzinny o efektownym trójkolorowym umaszczeniu."
+  },
+  {
+    "id": 15,
+    "breed": "Jack Russell Terrier",
+    "weight": 6.5,
+    "price": 3500,
+    "description": "Niewielki, ale niezwykle skoczny i pełen niespożytej energii pies dla bardzo aktywnych właścicieli."
+  },
+  {
+    "id": 16,
+    "breed": "Rottweiler",
+    "weight": 48,
+    "price": 4500,
+    "description": "Silny, pewny siebie i wierny pies obronny, wymagający konsekwentnego wychowania oraz odpowiedniej socjalizacji."
+  },
+  {
+    "id": 17,
+    "breed": "Cocker Spaniel angielski",
+    "weight": 14,
+    "price": 4200,
+    "description": "Radosny, czuły i aktywny pies o długich uszach, który uwielbia długie spacery i kontakt z rodziną."
+  },
+  {
+    "id": 18,
+    "breed": "Maltańczyk",
+    "weight": 3.5,
+    "price": 4800,
+    "description": "Delikatny, żywiołowy i oddany mały pies o śnieżnobiałym włosie, który nie gubi sierści jak typowe rasy."
+  },
+  {
+    "id": 19,
+    "breed": "Boxer",
+    "weight": 30,
+    "price": 4000,
+    "description": "Żywiołowy, radosny i bardzo lojalny pies, który do późnej starości zachowuje szczenięcą chęć do zabawy."
+  },
+  {
+    "id": 20,
+    "breed": "Shiba Inu",
+    "weight": 10,
+    "price": 6500,
+    "description": "Niezależny, czysty i inteligentny pies japońskiej rasy o lisim wyglądzie i kociej naturze."
+  }
+]
