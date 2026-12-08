@@ -1,10 +1,10 @@
 import { Link } from "react-router";
 import type { Dog } from "../../types/dog";
- 
+
 type DogCardProps = {
   dog: Dog;
 };
- 
+
 export const DogCard = ({ dog }: DogCardProps) => {
   return (
     <article className="dog-card">

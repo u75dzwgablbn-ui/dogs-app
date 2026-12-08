@@ -51,14 +51,20 @@ export const DogsPage = () => {
         onChange={(e) => setSearch(e.target.value)}
       />
 
-      <select value={size} onChange={(e) => updateParam("size", e.target.value, "all")}>
+      <select
+        value={size}
+        onChange={(e) => updateParam("size", e.target.value, "all")}
+      >
         <option value="all">Wszystkie</option>
         <option value="small">Mały (do 5 kg)</option>
         <option value="avg">Średni (5–10 kg)</option>
         <option value="big">Duży (powyżej 10 kg)</option>
       </select>
 
-      <select value={sort} onChange={(e) => updateParam("sort", e.target.value, "default")}>
+      <select
+        value={sort}
+        onChange={(e) => updateParam("sort", e.target.value, "default")}
+      >
         <option value="default">Domyślnie</option>
         <option value="name">Nazwa (A–Z)</option>
         <option value="priceAsc">Cena: od najniższej</option>
